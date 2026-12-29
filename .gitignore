@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and real scan results: never commit these
+.env
+.aws/
+*.pem
+*accessKeys*.csv
+reports/
+
+.DS_Store
